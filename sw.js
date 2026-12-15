@@ -1,5 +1,5 @@
-const CACHE="vector-six-5c23ff7fd9a46f"
-const FILES=["./","./assets/barlow-condensed-latin-800-italic-Cnej2eWp.woff2","./assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2","./assets/index-CACoxL4Z.js","./assets/index-DQq5wShE.css","./assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","./assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2","./echelon.webp","./handbook.webp","./helmet.webp","./icon-180.png","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest","./vector.svg"]
+const CACHE="vector-six-3f1abfb4a1252a"
+const FILES=["./","./assets/barlow-condensed-latin-800-italic-Cnej2eWp.woff2","./assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2","./assets/index-DMpEKeJW.js","./assets/index-f61MH0tZ.css","./assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","./assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2","./echelon.webp","./handbook.webp","./helmet.webp","./icon-180.png","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest","./vector.svg"]
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const c=await caches.open(CACHE)
  await c.addAll(FILES.map(p=>new Request(p,{cache:'reload'})))
